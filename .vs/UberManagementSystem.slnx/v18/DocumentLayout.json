@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\UberManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\services\\rideservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\services\\rideservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\services\\passengerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\services\\passengerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\models\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\models\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\models\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\models\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\migrations\\20260202190144_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\migrations\\20260202190144_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|c:\\users\\user\\desktop\\ubermanagementsystem\\ubermanagementsystem\\ubermanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EB788FFE-6B59-F0D5-1847-D1F918F82ABA}|UberManagementSystem\\UberManagementSystem.csproj|solutionrelative:ubermanagementsystem\\ubermanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Rating.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Rating.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Models\\Rating.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Rating.cs",
+              "RelativeToolTip": "UberManagementSystem\\Models\\Rating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:34:52.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Driver.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Models\\Driver.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Driver.cs",
+              "RelativeToolTip": "UberManagementSystem\\Models\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:33:28.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Passenger.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Models\\Passenger.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Passenger.cs",
+              "RelativeToolTip": "UberManagementSystem\\Models\\Passenger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:33:02.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ride.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Ride.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Models\\Ride.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Ride.cs",
+              "RelativeToolTip": "UberManagementSystem\\Models\\Ride.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:34:14.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Car.cs",
+              "RelativeToolTip": "UberManagementSystem\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:33:55.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RideService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Services\\RideService.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Services\\RideService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Services\\RideService.cs",
+              "RelativeToolTip": "UberManagementSystem\\Services\\RideService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:36:37.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PassengerService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Services\\PassengerService.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Services\\PassengerService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Services\\PassengerService.cs",
+              "RelativeToolTip": "UberManagementSystem\\Services\\PassengerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:36:07.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Program.cs",
+              "RelativeToolTip": "UberManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:30:22.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Models\\Payment.cs",
+              "RelativeToolTip": "UberManagementSystem\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:34:33.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "UberManagementSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T19:37:22.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260202190144_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Migrations\\20260202190144_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Migrations\\20260202190144_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Migrations\\20260202190144_InitialCreate.cs",
+              "RelativeToolTip": "UberManagementSystem\\Migrations\\20260202190144_InitialCreate.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T19:01:44.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UberManagementSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "UberManagementSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:35:28.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UberManagementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\UberManagementSystem.csproj",
+              "RelativeDocumentMoniker": "UberManagementSystem\\UberManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UberManagementSystem\\UberManagementSystem\\UberManagementSystem.csproj",
+              "RelativeToolTip": "UberManagementSystem\\UberManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-02T05:30:54.032Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
